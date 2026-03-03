@@ -15,11 +15,11 @@
 
 ## Estructura de Carpetas
 canchapp/
-├── public/ # Archivos estáticos
+├── public/  Archivos estáticos
 ├── src/
-│ ├── assets/ # Imágenes, fuentes
-│ ├── components/ # Componentes reutilizables
-│ │ ├── common/ # Componentes comunes
+│ ├── assets/ Imágenes, fuentes
+│ ├── components/ Componentes reutilizables
+│ │ ├── common/ Componentes comunes
 │ │ ├── layout/ # Navbar, Sidebar, Footer
 │ │ └── map/ # Componentes del mapa
 │ ├── pages/ # Páginas de la aplicación
@@ -31,3 +31,18 @@ canchapp/
 │ └── main.jsx # Entry point
 ├── [.env.local] # Variables de entorno
 └── package.json
+
+
+## Decisiones Arquitectónicas
+
+### ¿Por qué React + Vite?
+- **Rendimiento:** HMR instantáneo
+- **Productividad:** Experiencia de desarrollo optimizada
+- **Ecosistema:** Amplia comunidad y librerías
+- **Escalabilidad:** Arquitectura basada en componentes
+
+### ¿Por qué Tailwind CSS?
+- **Velocidad de desarrollo:** Utility-first approach
+- **Consistencia:** Sistema de diseño predefinido
+- **Responsive:** Mobile-first por defecto
+- **Bundle size:** PurgeCSS elimina CSS no utilizado

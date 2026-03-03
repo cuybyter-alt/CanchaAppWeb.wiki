@@ -1,7 +1,7 @@
 
 ---
 
-### 5. **Comunicación con Backend**
+### **Comunicación con Backend**
 ````markdown
 # 🔌 Comunicación con Backend (API)
 

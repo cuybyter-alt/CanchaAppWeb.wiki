@@ -14,3 +14,20 @@
 - **React Icons:** Iconografía
 
 ## Estructura de Carpetas
+canchapp/
+├── public/ # Archivos estáticos
+├── src/
+│ ├── assets/ # Imágenes, fuentes
+│ ├── components/ # Componentes reutilizables
+│ │ ├── common/ # Componentes comunes
+│ │ ├── layout/ # Navbar, Sidebar, Footer
+│ │ └── map/ # Componentes del mapa
+│ ├── pages/ # Páginas de la aplicación
+│ ├── services/ # Servicios API
+│ ├── hooks/ # Custom hooks
+│ ├── utils/ # Utilidades
+│ ├── config/ # Configuraciones
+│ ├── App.jsx # Componente principal
+│ └── main.jsx # Entry point
+├── [.env.local] # Variables de entorno
+└── package.json
